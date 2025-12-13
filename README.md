@@ -88,16 +88,6 @@ Implements recursive methods
 
 Demonstrates recursion and base conditions
 
-📸 Screenshots
-
-(Add screenshots of GUI and code here for better GitHub presentation)
-
-👨‍💻 Author
-
-Bhargav
-🎓 Computer Science Student
-📍 India
-
 📄 License
 
 This project is intended for academic and educational purposes only.
